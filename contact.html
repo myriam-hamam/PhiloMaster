@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Philo Master</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <img src="images/logo.png" alt="Philo Master Logo">
+            <span data-key="company_name">Philo Master</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" data-key="home">Home</a></li>
+            <li><a href="about.html" data-key="about">About Us</a></li>
+            <li><a href="products.html" data-key="products">Products</a></li>
+            <li><a href="contact.html" class="active" data-key="contact">Contact</a></li>
+        </ul>
+        <div class="controls">
+            <button id="lang-btn">عربي</button>
+            <button id="theme-btn">🌙 Dark</button>
+        </div>
+    </nav>
+
+    <section class="contact-section">
+        <div class="contact-header">
+            <h1 data-key="contact_title">Get In Touch</h1>
+            <p data-key="contact_desc">We would love to hear from you. Reach out using the details below.</p>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2 data-key="contact_person">Eng. Maher Hamam Ibrahim</h2>
+                <h4 data-key="contact_role" style="color: var(--accent-color); margin-bottom: 1.5rem;">General Manager</h4>
+                
+                <div class="info-item">
+                    <span class="icon">📱</span>
+                    <div>
+                        <strong data-key="phone_label">Mobile:</strong>
+                        <p>01273867872</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span class="icon">📧</span>
+                    <div>
+                        <strong data-key="email_label">Email:</strong>
+                        <p>maherhamam30@gmail.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span class="icon">📍</span>
+                    <div>
+                        <strong data-key="location_label">Location:</strong>
+                        <p data-key="location_value">Shubra El Kheima</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <form action="#">
+                    <div class="input-group">
+                        <label data-key="form_name">Name</label>
+                        <input type="text">
+                    </div>
+                    <div class="input-group">
+                        <label data-key="form_email">Email</label>
+                        <input type="email">
+                    </div>
+                    <div class="input-group">
+                        <label data-key="form_message">Message</label>
+                        <textarea rows="5"></textarea>
+                    </div>
+                    <button type="submit" data-key="form_submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-column footer-brand">
+                <img src="images/logo.png" alt="Philo Master Logo">
+                <p data-key="footer_brand_desc">Trading Masterbatch Colors & Recycled Materials | Quality Guaranteed</p>
+            </div>
+            <div class="footer-column">
+                <h3 data-key="footer_address_title">Address</h3>
+                <p data-key="location_value">Shubra El Kheima</p>
+            </div>
+            <div class="footer-column">
+                <h3 data-key="footer_contact_title">Contact Us</h3>
+                <p><strong data-key="contact_person">Eng. Maher Hamam Ibrahim</strong></p>
+                <p>01273867872</p>
+                <p>maherhamam30@gmail.com</p>
+                <p>www.philomaster.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 <span data-key="all_rights">All Rights Reserved</span> <span data-key="company_name">Philo Master</span>.</p>
+            <p class="developer-credit">Developed by Myriam Hamam | Software Engineer</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
